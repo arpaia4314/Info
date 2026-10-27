@@ -1,0 +1,7 @@
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\bin\Debug\es30_aggiuntivi.exe.config
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\bin\Debug\es30_aggiuntivi.exe
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\bin\Debug\es30_aggiuntivi.pdb
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\obj\Debug\es30_aggiuntivi.csproj.AssemblyReference.cache
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\obj\Debug\es30_aggiuntivi.csproj.CoreCompileInputs.cache
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\obj\Debug\es30_aggiuntivi.exe
+C:\Users\OEM\Desktop\es30_aggiuntivi_solution\es30_aggiuntivi\obj\Debug\es30_aggiuntivi.pdb

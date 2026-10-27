@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OEM\\Desktop\\es21pag175_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D52D7C4-8D8F-4758-B7E0-31D68F623E8E}|es21pag175\\es21pag175.csproj|c:\\users\\oem\\desktop\\es21pag175_solution\\es21pag175\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D52D7C4-8D8F-4758-B7E0-31D68F623E8E}|es21pag175\\es21pag175.csproj|solutionrelative:es21pag175\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\OEM\\Desktop\\es21pag175_solution\\es21pag175\\Program.cs",
+              "RelativeDocumentMoniker": "es21pag175\\Program.cs",
+              "ToolTip": "C:\\Users\\OEM\\Desktop\\es21pag175_solution\\es21pag175\\Program.cs",
+              "RelativeToolTip": "es21pag175\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-26T09:12:39.315Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

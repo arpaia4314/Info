@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\INFORMATICA\\ES SCUOLA\\n19pag174_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1884882-0DA5-422B-90E7-BFD45780CEBC}|n19pag174\\n19pag174.csproj|d:\\informatica\\es scuola\\n19pag174_solution\\n19pag174\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1884882-0DA5-422B-90E7-BFD45780CEBC}|n19pag174\\n19pag174.csproj|solutionrelative:n19pag174\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\INFORMATICA\\ES SCUOLA\\n19pag174_solution\\n19pag174\\Program.cs",
+              "RelativeDocumentMoniker": "n19pag174\\Program.cs",
+              "ToolTip": "D:\\INFORMATICA\\ES SCUOLA\\n19pag174_solution\\n19pag174\\Program.cs",
+              "RelativeToolTip": "n19pag174\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T18:14:34.909Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\bin\Debug\Es8_pag117.exe.config
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\bin\Debug\Es8_pag117.exe
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\bin\Debug\Es8_pag117.pdb
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\obj\Debug\Es8_pag117.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\obj\Debug\Es8_pag117.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\obj\Debug\Es8_pag117.exe
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\obj\Debug\Es8_pag117.pdb
+C:\Users\a.arpaia.4314\Desktop\Es8_pag117_Solution\Es8_pag117\obj\Debug\Es8_pag117.exe.config

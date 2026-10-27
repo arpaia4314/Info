@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\INFORMATICA\\ES SCUOLA\\n01_HelloWord_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8347D5-7BAA-4B5C-B81F-E3D42C254AD6}|ES01_HelloWord\\ES01_HelloWord.csproj|d:\\informatica\\es scuola\\n01_helloword_solution\\es01_helloword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8347D5-7BAA-4B5C-B81F-E3D42C254AD6}|ES01_HelloWord\\ES01_HelloWord.csproj|solutionrelative:es01_helloword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\INFORMATICA\\ES SCUOLA\\n01_HelloWord_Solution\\ES01_HelloWord\\Program.cs",
+              "RelativeDocumentMoniker": "ES01_HelloWord\\Program.cs",
+              "ToolTip": "D:\\INFORMATICA\\ES SCUOLA\\n01_HelloWord_Solution\\ES01_HelloWord\\Program.cs",
+              "RelativeToolTip": "ES01_HelloWord\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T18:07:00.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

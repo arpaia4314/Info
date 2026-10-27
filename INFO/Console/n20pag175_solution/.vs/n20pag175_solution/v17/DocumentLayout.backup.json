@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alberto.barbero\\Desktop\\n20pag175_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A814BDC7-E1D9-43B7-A2BD-C8A64D67D926}|n20pag175\\n20pag175.csproj|c:\\users\\alberto.barbero\\desktop\\n20pag175_solution\\n20pag175\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A814BDC7-E1D9-43B7-A2BD-C8A64D67D926}|n20pag175\\n20pag175.csproj|solutionrelative:n20pag175\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alberto.barbero\\Desktop\\n20pag175_solution\\n20pag175\\Program.cs",
+              "RelativeDocumentMoniker": "n20pag175\\Program.cs",
+              "ToolTip": "C:\\Users\\alberto.barbero\\Desktop\\n20pag175_solution\\n20pag175\\Program.cs",
+              "RelativeToolTip": "n20pag175\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T08:17:33.804Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

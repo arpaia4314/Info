@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\bin\Debug\ES01_HelloWord.exe.config
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\bin\Debug\ES01_HelloWord.exe
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\bin\Debug\ES01_HelloWord.pdb
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\obj\Debug\ES01_HelloWord.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\obj\Debug\ES01_HelloWord.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\obj\Debug\ES01_HelloWord.exe
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\obj\Debug\ES01_HelloWord.pdb
+C:\Users\a.arpaia.4314\Desktop\ES01_HelloWord_Solution\ES01_HelloWord\obj\Debug\ES01_HelloWord.exe.config

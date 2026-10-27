@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\bin\Debug\es03rispasso.exe.config
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\bin\Debug\es03rispasso.exe
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\bin\Debug\es03rispasso.pdb
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\obj\Debug\es03rispasso.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\obj\Debug\es03rispasso.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\obj\Debug\es03rispasso.exe
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\obj\Debug\es03rispasso.pdb
+C:\Users\a.arpaia.4314\Desktop\es03rispasso_solution\es03rispasso\obj\Debug\es03rispasso.exe.config

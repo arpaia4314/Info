@@ -1,0 +1,8 @@
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\bin\Debug\n11pag174.exe.config
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\bin\Debug\n11pag174.exe
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\bin\Debug\n11pag174.pdb
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\obj\Debug\n11pag174.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\obj\Debug\n11pag174.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\obj\Debug\n11pag174.exe
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\obj\Debug\n11pag174.pdb
+C:\Users\alberto.barbero\Desktop\n11pag174_solution\n11pag174\obj\Debug\n11pag174.exe.config

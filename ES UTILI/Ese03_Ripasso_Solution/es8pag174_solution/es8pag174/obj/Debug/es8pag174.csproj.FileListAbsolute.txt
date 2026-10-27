@@ -1,0 +1,7 @@
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\bin\Debug\es8pag174.exe.config
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\bin\Debug\es8pag174.exe
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\bin\Debug\es8pag174.pdb
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\obj\Debug\es8pag174.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\obj\Debug\es8pag174.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\obj\Debug\es8pag174.exe
+C:\Users\a.arpaia.4314\source\repos\es8pag174_solution\es8pag174\obj\Debug\es8pag174.pdb

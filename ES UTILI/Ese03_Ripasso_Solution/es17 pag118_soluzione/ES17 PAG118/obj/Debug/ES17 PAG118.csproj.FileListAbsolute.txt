@@ -1,0 +1,2 @@
+C:\Users\OEM\Desktop\Informatica\ES17 PAG118_soluzione\ES17 PAG118\obj\Debug\ES17 PAG118.csproj.AssemblyReference.cache
+C:\Users\OEM\Desktop\Informatica\ES17 PAG118_soluzione\ES17 PAG118\obj\Debug\ES17 PAG118.csproj.CoreCompileInputs.cache

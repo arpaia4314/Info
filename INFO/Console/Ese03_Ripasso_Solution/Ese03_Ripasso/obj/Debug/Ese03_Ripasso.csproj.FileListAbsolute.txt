@@ -1,0 +1,16 @@
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\bin\Debug\Ese03_Ripasso.exe.config
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\bin\Debug\Ese03_Ripasso.exe
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\bin\Debug\Ese03_Ripasso.pdb
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.exe
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.pdb
+C:\Users\oscar.cambieri\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.exe.config
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\bin\Debug\Ese03_Ripasso.exe.config
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\bin\Debug\Ese03_Ripasso.exe
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\bin\Debug\Ese03_Ripasso.pdb
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.exe.config
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.exe
+C:\Users\alberto.barbero\Desktop\Ese03_Ripasso_Solution\Ese03_Ripasso\obj\Debug\Ese03_Ripasso.pdb

@@ -1,0 +1,8 @@
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\bin\Debug\Ese08_Pag117.exe.config
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\bin\Debug\Ese08_Pag117.exe
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\bin\Debug\Ese08_Pag117.pdb
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\obj\Debug\Ese08_Pag117.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\obj\Debug\Ese08_Pag117.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\obj\Debug\Ese08_Pag117.exe
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\obj\Debug\Ese08_Pag117.pdb
+C:\Users\oscar.cambieri\Desktop\Ese08_Pag117_Solution\Ese08_Pag117\obj\Debug\Ese08_Pag117.exe.config

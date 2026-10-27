@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\nas01\\AreaScambio\\_INF\\3-TERZE\\3B INF 2026-2027\\INFO\\Console\\Ese02_InputControllato_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A1BBED3-3570-49C2-A695-EBECE1579541}|Ese02_InputControllato\\Ese02_InputControllato.csproj|\\\\nas01\\areascambio\\_inf\\3-terze\\3b inf 2026-2027\\info\\console\\ese02_inputcontrollato_solution\\ese02_inputcontrollato\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\nas01\\AreaScambio\\_INF\\3-TERZE\\3B INF 2026-2027\\INFO\\Console\\Ese02_InputControllato_Solution\\Ese02_InputControllato\\Program.cs",
+              "RelativeDocumentMoniker": "Ese02_InputControllato\\Program.cs",
+              "ToolTip": "\\\\nas01\\AreaScambio\\_INF\\3-TERZE\\3B INF 2026-2027\\INFO\\Console\\Ese02_InputControllato_Solution\\Ese02_InputControllato\\Program.cs",
+              "RelativeToolTip": "Ese02_InputControllato\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:06:08.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

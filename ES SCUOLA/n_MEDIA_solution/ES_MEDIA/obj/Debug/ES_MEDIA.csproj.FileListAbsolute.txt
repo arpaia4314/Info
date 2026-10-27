@@ -1,0 +1,8 @@
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\bin\Debug\ES_MEDIA.exe.config
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\bin\Debug\ES_MEDIA.exe
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\bin\Debug\ES_MEDIA.pdb
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\obj\Debug\ES_MEDIA.csproj.AssemblyReference.cache
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\obj\Debug\ES_MEDIA.csproj.CoreCompileInputs.cache
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\obj\Debug\ES_MEDIA.exe
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\obj\Debug\ES_MEDIA.pdb
+D:\Informatica\ES_MEDIA_solution\ES_MEDIA\obj\Debug\ES_MEDIA.exe.config

@@ -1,0 +1,7 @@
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\bin\Debug\es21pag175.exe.config
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\bin\Debug\es21pag175.exe
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\bin\Debug\es21pag175.pdb
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\obj\Debug\es21pag175.csproj.AssemblyReference.cache
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\obj\Debug\es21pag175.csproj.CoreCompileInputs.cache
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\obj\Debug\es21pag175.exe
+C:\Users\OEM\Desktop\es21pag175_solution\es21pag175\obj\Debug\es21pag175.pdb

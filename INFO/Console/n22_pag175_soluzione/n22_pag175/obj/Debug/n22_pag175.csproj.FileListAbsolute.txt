@@ -1,0 +1,7 @@
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\bin\Debug\n22_pag175.exe.config
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\bin\Debug\n22_pag175.exe
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\bin\Debug\n22_pag175.pdb
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\obj\Debug\n22_pag175.csproj.AssemblyReference.cache
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\obj\Debug\n22_pag175.csproj.CoreCompileInputs.cache
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\obj\Debug\n22_pag175.exe
+C:\Users\j.trigoconte.4613\Desktop\esercizi inf visual studio\n22_pag175_soluzione\n22_pag175\obj\Debug\n22_pag175.pdb

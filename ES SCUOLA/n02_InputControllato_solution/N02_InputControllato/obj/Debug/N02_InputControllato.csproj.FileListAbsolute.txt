@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\obj\Debug\N02_InputControllato.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\obj\Debug\N02_InputControllato.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\bin\Debug\N02_InputControllato.exe.config
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\bin\Debug\N02_InputControllato.exe
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\bin\Debug\N02_InputControllato.pdb
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\obj\Debug\N02_InputControllato.exe
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\obj\Debug\N02_InputControllato.pdb
+C:\Users\a.arpaia.4314\Desktop\N02_InputControllato_solution\N02_InputControllato\obj\Debug\N02_InputControllato.exe.config

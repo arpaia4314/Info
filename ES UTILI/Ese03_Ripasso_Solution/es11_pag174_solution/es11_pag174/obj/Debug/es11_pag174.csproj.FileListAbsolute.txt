@@ -1,0 +1,7 @@
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\bin\Debug\es11_pag174.exe.config
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\bin\Debug\es11_pag174.exe
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\bin\Debug\es11_pag174.pdb
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\obj\Debug\es11_pag174.csproj.AssemblyReference.cache
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\obj\Debug\es11_pag174.csproj.CoreCompileInputs.cache
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\obj\Debug\es11_pag174.exe
+C:\Users\OEM\source\repos\es11_pag174_solution\es11_pag174\obj\Debug\es11_pag174.pdb

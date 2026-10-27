@@ -1,0 +1,8 @@
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\bin\Debug\Es21Pag175.exe.config
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\bin\Debug\Es21Pag175.exe
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\bin\Debug\Es21Pag175.pdb
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\obj\Debug\Es21Pag175.csproj.AssemblyReference.cache
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\obj\Debug\Es21Pag175.csproj.CoreCompileInputs.cache
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\obj\Debug\Es21Pag175.exe
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\obj\Debug\Es21Pag175.pdb
+C:\Users\f.maselli.4483\Desktop\Es21Pag175_Solution\Es21Pag175\obj\Debug\Es21Pag175.exe.config

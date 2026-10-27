@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\es03rispasso_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B58B2C-13F8-44E7-BE90-6576D9786A20}|es03rispasso\\es03rispasso.csproj|c:\\users\\a.arpaia.4314\\desktop\\es03rispasso_solution\\es03rispasso\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B58B2C-13F8-44E7-BE90-6576D9786A20}|es03rispasso\\es03rispasso.csproj|solutionrelative:es03rispasso\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\es03rispasso_solution\\es03rispasso\\Program.cs",
+              "RelativeDocumentMoniker": "es03rispasso\\Program.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\es03rispasso_solution\\es03rispasso\\Program.cs",
+              "RelativeToolTip": "es03rispasso\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAGAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T07:05:31.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

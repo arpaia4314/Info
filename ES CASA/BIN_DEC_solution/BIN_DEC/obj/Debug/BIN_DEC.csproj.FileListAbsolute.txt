@@ -1,0 +1,7 @@
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\bin\Debug\BIN_DEC.exe.config
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\bin\Debug\BIN_DEC.exe
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\bin\Debug\BIN_DEC.pdb
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\obj\Debug\BIN_DEC.csproj.AssemblyReference.cache
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\obj\Debug\BIN_DEC.csproj.CoreCompileInputs.cache
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\obj\Debug\BIN_DEC.exe
+C:\Users\OEM\Desktop\BIN_DEC_solution\BIN_DEC\obj\Debug\BIN_DEC.pdb

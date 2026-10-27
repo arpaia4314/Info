@@ -1,0 +1,7 @@
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\bin\Debug\n19pag174.exe.config
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\bin\Debug\n19pag174.exe
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\bin\Debug\n19pag174.pdb
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\obj\Debug\n19pag174.csproj.AssemblyReference.cache
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\obj\Debug\n19pag174.csproj.CoreCompileInputs.cache
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\obj\Debug\n19pag174.exe
+D:\INFORMATICA\ES SCUOLA\n19pag174_solution\n19pag174\obj\Debug\n19pag174.pdb

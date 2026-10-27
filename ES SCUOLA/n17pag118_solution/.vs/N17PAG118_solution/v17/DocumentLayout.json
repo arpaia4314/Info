@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\N17PAG118_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF60A46-17D5-423F-82A1-077925C4E644}|N17PAG118\\N17PAG118.csproj|c:\\users\\a.arpaia.4314\\desktop\\n17pag118_solution\\n17pag118\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF60A46-17D5-423F-82A1-077925C4E644}|N17PAG118\\N17PAG118.csproj|solutionrelative:n17pag118\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\N17PAG118_solution\\N17PAG118\\Program.cs",
+              "RelativeDocumentMoniker": "N17PAG118\\Program.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\N17PAG118_solution\\N17PAG118\\Program.cs",
+              "RelativeToolTip": "N17PAG118\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T08:00:02.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

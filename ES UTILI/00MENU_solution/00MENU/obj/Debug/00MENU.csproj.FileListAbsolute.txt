@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\bin\Debug\00MENU.exe.config
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\bin\Debug\00MENU.exe
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\bin\Debug\00MENU.pdb
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\obj\Debug\00MENU.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\obj\Debug\00MENU.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\obj\Debug\00MENU.exe
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\obj\Debug\00MENU.pdb
+C:\Users\a.arpaia.4314\Desktop\00MENU_solution\00MENU\obj\Debug\00MENU.exe.config
