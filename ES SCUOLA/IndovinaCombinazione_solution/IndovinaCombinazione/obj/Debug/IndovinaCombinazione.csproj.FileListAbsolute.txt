@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\bin\Debug\IndovinaCombinazione.exe.config
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\bin\Debug\IndovinaCombinazione.exe
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\bin\Debug\IndovinaCombinazione.pdb
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.exe
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.pdb
+C:\Users\a.arpaia.4314\Desktop\IndovinaCombinazione_solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.exe.config
