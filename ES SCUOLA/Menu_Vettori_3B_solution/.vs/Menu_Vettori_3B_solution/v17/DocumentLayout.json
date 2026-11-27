@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Downloads\\Menu_Vettori_3B_solution\\",
+  "WorkspaceRootPath": "E:\\INFORMATICA\\ES SCUOLA\\Menu_Vettori_3B_solution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9483B51B-12E1-4B6A-AE61-483C7ECAC50E}|Menu_Vettori_3B\\Menu_Vettori_3B.csproj|c:\\users\\a.arpaia.4314\\downloads\\menu_vettori_3b_solution\\menu_vettori_3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9483B51B-12E1-4B6A-AE61-483C7ECAC50E}|Menu_Vettori_3B\\Menu_Vettori_3B.csproj|e:\\informatica\\es scuola\\menu_vettori_3b_solution\\menu_vettori_3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9483B51B-12E1-4B6A-AE61-483C7ECAC50E}|Menu_Vettori_3B\\Menu_Vettori_3B.csproj|solutionrelative:menu_vettori_3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Downloads\\Menu_Vettori_3B_solution\\Menu_Vettori_3B\\Program.cs",
+              "DocumentMoniker": "E:\\INFORMATICA\\ES SCUOLA\\Menu_Vettori_3B_solution\\Menu_Vettori_3B\\Program.cs",
               "RelativeDocumentMoniker": "Menu_Vettori_3B\\Program.cs",
-              "ToolTip": "C:\\Users\\a.arpaia.4314\\Downloads\\Menu_Vettori_3B_solution\\Menu_Vettori_3B\\Program.cs",
+              "ToolTip": "E:\\INFORMATICA\\ES SCUOLA\\Menu_Vettori_3B_solution\\Menu_Vettori_3B\\Program.cs",
               "RelativeToolTip": "Menu_Vettori_3B\\Program.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAgwFQAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwFQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-23T07:55:45.123Z",
               "EditorCaption": ""

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\AlgortitmiFondamentali_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9C57409-7B8E-4C31-94AA-FD9A818B99DF}|AlgoritmiFondamentali\\AlgoritmiFondamentali.csproj|C:\\Users\\a.arpaia.4314\\Desktop\\AlgortitmiFondamentali_solution\\algoritmifondamentali\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9C57409-7B8E-4C31-94AA-FD9A818B99DF}|AlgoritmiFondamentali\\AlgoritmiFondamentali.csproj|solutionrelative:algoritmifondamentali\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9C57409-7B8E-4C31-94AA-FD9A818B99DF}|AlgoritmiFondamentali\\AlgoritmiFondamentali.csproj|c:\\users\\a.arpaia.4314\\desktop\\algortitmifondamentali_solution\\algoritmifondamentali\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9C57409-7B8E-4C31-94AA-FD9A818B99DF}|AlgoritmiFondamentali\\AlgoritmiFondamentali.csproj|solutionrelative:algoritmifondamentali\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClsVettori.cs",
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\AlgortitmiFondamentali_solution\\AlgoritmiFondamentali\\ClsVettori.cs",
+              "RelativeDocumentMoniker": "AlgoritmiFondamentali\\ClsVettori.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\AlgortitmiFondamentali_solution\\AlgoritmiFondamentali\\ClsVettori.cs",
+              "RelativeToolTip": "AlgoritmiFondamentali\\ClsVettori.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwGkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:59:36.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\AlgortitmiFondamentali_solution\\AlgoritmiFondamentali\\Program.cs",
+              "RelativeDocumentMoniker": "AlgoritmiFondamentali\\Program.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\AlgortitmiFondamentali_solution\\AlgoritmiFondamentali\\Program.cs",
+              "RelativeToolTip": "AlgoritmiFondamentali\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwDoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:56:14.157Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

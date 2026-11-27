@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\bin\Debug\TrasmissioneParametri.exe.config
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\bin\Debug\TrasmissioneParametri.exe
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\bin\Debug\TrasmissioneParametri.pdb
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\obj\Debug\TrasmissioneParametri.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\obj\Debug\TrasmissioneParametri.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\obj\Debug\TrasmissioneParametri.exe
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\obj\Debug\TrasmissioneParametri.pdb
+C:\Users\a.arpaia.4314\Desktop\Arpaia_06-11-2026\TrasmissioneParametri_solution\TrasmissioneParametri\obj\Debug\TrasmissioneParametri.exe.config

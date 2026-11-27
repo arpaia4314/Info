@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alberto.barbero\\Desktop\\EserciziVettori3B_solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55CE432C-1C56-4D0E-96C3-D98CD55E2A09}|EserciziVettori3B\\EserciziVettori3B.csproj|c:\\users\\alberto.barbero\\desktop\\esercizivettori3b_solution\\esercizivettori3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55CE432C-1C56-4D0E-96C3-D98CD55E2A09}|EserciziVettori3B\\EserciziVettori3B.csproj|solutionrelative:esercizivettori3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alberto.barbero\\Desktop\\EserciziVettori3B_solution\\EserciziVettori3B\\Program.cs",
+              "RelativeDocumentMoniker": "EserciziVettori3B\\Program.cs",
+              "ToolTip": "C:\\Users\\alberto.barbero\\Desktop\\EserciziVettori3B_solution\\EserciziVettori3B\\Program.cs",
+              "RelativeToolTip": "EserciziVettori3B\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAewBoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T08:19:15.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

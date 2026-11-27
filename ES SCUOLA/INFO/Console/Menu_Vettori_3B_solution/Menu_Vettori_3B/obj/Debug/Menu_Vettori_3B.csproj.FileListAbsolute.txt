@@ -1,0 +1,16 @@
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\bin\Debug\Menu_Vettori_3B.exe.config
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\bin\Debug\Menu_Vettori_3B.exe
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\bin\Debug\Menu_Vettori_3B.pdb
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.exe
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.pdb
+C:\Users\alberto.barbero\Desktop\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.exe.config
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.exe.config
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.exe
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\obj\Debug\Menu_Vettori_3B.pdb
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\bin\Debug\Menu_Vettori_3B.exe.config
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\bin\Debug\Menu_Vettori_3B.exe
+C:\Users\oscar.cambieri\Desktop\3 INF B\Menu_Vettori_3B_solution\Menu_Vettori_3B\bin\Debug\Menu_Vettori_3B.pdb

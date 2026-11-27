@@ -1,0 +1,15 @@
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\bin\Debug\Rigori.exe.config
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\bin\Debug\Rigori.exe
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\bin\Debug\Rigori.pdb
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\obj\Debug\Rigori.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\obj\Debug\Rigori.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\obj\Debug\Rigori.exe
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\obj\Debug\Rigori.pdb
+C:\Users\a.arpaia.4314\Desktop\Rigori_Solution\Rigori\obj\Debug\Rigori.exe.config
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\bin\Debug\Rigori.exe.config
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\bin\Debug\Rigori.exe
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\bin\Debug\Rigori.pdb
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\obj\Debug\Rigori.csproj.AssemblyReference.cache
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\obj\Debug\Rigori.csproj.CoreCompileInputs.cache
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\obj\Debug\Rigori.exe
+D:\INFORMATICA\ES SCUOLA\Rigori_Solution\Rigori\obj\Debug\Rigori.pdb

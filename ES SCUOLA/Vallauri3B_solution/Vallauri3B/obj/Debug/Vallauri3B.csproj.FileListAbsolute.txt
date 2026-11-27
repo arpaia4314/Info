@@ -1,0 +1,8 @@
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\obj\Debug\Vallauri3B.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\obj\Debug\Vallauri3B.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\bin\Debug\Vallauri3B.exe.config
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\bin\Debug\Vallauri3B.exe
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\bin\Debug\Vallauri3B.pdb
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\obj\Debug\Vallauri3B.exe
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\obj\Debug\Vallauri3B.pdb
+C:\Users\alberto.barbero\Desktop\Vallauri3B_solution\Vallauri3B\obj\Debug\Vallauri3B.exe.config

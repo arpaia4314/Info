@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\bin\Debug\AlgoritmiFondamentali.exe.config
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\bin\Debug\AlgoritmiFondamentali.exe
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\bin\Debug\AlgoritmiFondamentali.pdb
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\obj\Debug\AlgoritmiFondamentali.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\obj\Debug\AlgoritmiFondamentali.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\obj\Debug\AlgoritmiFondamentali.exe
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\obj\Debug\AlgoritmiFondamentali.pdb
+C:\Users\a.arpaia.4314\Desktop\AlgortitmiFondamentali_solution\AlgoritmiFondamentali\obj\Debug\AlgoritmiFondamentali.exe.config
