@@ -1,8 +1,0 @@
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\bin\Debug\snake.exe.config
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\bin\Debug\snake.exe
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\bin\Debug\snake.pdb
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\obj\Debug\snake.csproj.AssemblyReference.cache
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\obj\Debug\snake.csproj.CoreCompileInputs.cache
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\obj\Debug\snake.exe
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\obj\Debug\snake.pdb
-C:\Users\alberto.barbero\Desktop\snake_solution\snake\obj\Debug\snake.exe.config

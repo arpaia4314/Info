@@ -1,8 +1,0 @@
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\bin\Debug\IndovinaCombinazione.exe.config
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\bin\Debug\IndovinaCombinazione.exe
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\bin\Debug\IndovinaCombinazione.pdb
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.csproj.AssemblyReference.cache
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.csproj.CoreCompileInputs.cache
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.exe
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.pdb
-C:\Users\oscar.cambieri\Desktop\IndovinaCombinazione_Solution\IndovinaCombinazione\obj\Debug\IndovinaCombinazione.exe.config

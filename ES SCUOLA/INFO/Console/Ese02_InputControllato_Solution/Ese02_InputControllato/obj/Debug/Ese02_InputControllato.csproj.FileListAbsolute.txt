@@ -1,8 +1,0 @@
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\bin\Debug\Ese02_InputControllato.exe.config
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\bin\Debug\Ese02_InputControllato.exe
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\bin\Debug\Ese02_InputControllato.pdb
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\obj\Debug\Ese02_InputControllato.csproj.AssemblyReference.cache
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\obj\Debug\Ese02_InputControllato.csproj.CoreCompileInputs.cache
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\obj\Debug\Ese02_InputControllato.exe
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\obj\Debug\Ese02_InputControllato.pdb
-C:\Users\oscar.cambieri\Desktop\Ese02_InputControllato_Solution\Ese02_InputControllato\obj\Debug\Ese02_InputControllato.exe.config

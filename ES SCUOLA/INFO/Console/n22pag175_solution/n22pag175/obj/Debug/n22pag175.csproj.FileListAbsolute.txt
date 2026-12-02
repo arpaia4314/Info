@@ -1,8 +1,0 @@
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\bin\Debug\n22pag175.exe.config
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\bin\Debug\n22pag175.exe
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\bin\Debug\n22pag175.pdb
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\obj\Debug\n22pag175.csproj.AssemblyReference.cache
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\obj\Debug\n22pag175.csproj.CoreCompileInputs.cache
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\obj\Debug\n22pag175.exe
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\obj\Debug\n22pag175.pdb
-\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2026-2027\INFO\Console\n22pag175_solution\n22pag175\obj\Debug\n22pag175.exe.config

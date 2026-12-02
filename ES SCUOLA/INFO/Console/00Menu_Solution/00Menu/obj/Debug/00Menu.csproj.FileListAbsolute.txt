@@ -1,8 +1,0 @@
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\bin\Debug\00Menu.exe.config
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\bin\Debug\00Menu.exe
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\bin\Debug\00Menu.pdb
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\obj\Debug\00Menu.csproj.AssemblyReference.cache
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\obj\Debug\00Menu.csproj.CoreCompileInputs.cache
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\obj\Debug\00Menu.exe
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\obj\Debug\00Menu.pdb
-C:\Users\oscar.cambieri\Desktop\00Menu_Solution\00Menu\obj\Debug\00Menu.exe.config

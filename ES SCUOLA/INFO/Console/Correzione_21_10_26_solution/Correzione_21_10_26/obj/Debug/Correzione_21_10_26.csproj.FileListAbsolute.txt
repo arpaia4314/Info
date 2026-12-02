@@ -1,8 +1,0 @@
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\bin\Debug\Correzione_21_10_26.exe.config
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\bin\Debug\Correzione_21_10_26.exe
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\bin\Debug\Correzione_21_10_26.pdb
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\obj\Debug\Correzione_21_10_26.csproj.AssemblyReference.cache
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\obj\Debug\Correzione_21_10_26.csproj.CoreCompileInputs.cache
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\obj\Debug\Correzione_21_10_26.exe
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\obj\Debug\Correzione_21_10_26.pdb
-C:\Users\alberto.barbero\Desktop\Correzione_21_10_26_solution\Correzione_21_10_26\obj\Debug\Correzione_21_10_26.exe.config

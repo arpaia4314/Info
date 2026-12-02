@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\bin\Debug\ConfontoRicerche.exe.config
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\bin\Debug\ConfontoRicerche.exe
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\bin\Debug\ConfontoRicerche.pdb
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\obj\Debug\ConfontoRicerche.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\obj\Debug\ConfontoRicerche.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\obj\Debug\ConfontoRicerche.exe
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\obj\Debug\ConfontoRicerche.pdb
+C:\Users\a.arpaia.4314\Desktop\ConfontoRicerche_solution\ConfontoRicerche\obj\Debug\ConfontoRicerche.exe.config

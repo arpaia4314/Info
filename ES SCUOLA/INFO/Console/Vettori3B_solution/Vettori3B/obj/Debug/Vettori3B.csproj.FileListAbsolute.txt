@@ -1,8 +1,0 @@
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\bin\Debug\Vettori3B.exe.config
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\bin\Debug\Vettori3B.exe
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\bin\Debug\Vettori3B.pdb
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\obj\Debug\Vettori3B.csproj.AssemblyReference.cache
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\obj\Debug\Vettori3B.csproj.CoreCompileInputs.cache
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\obj\Debug\Vettori3B.exe
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\obj\Debug\Vettori3B.pdb
-C:\Users\alberto.barbero\Desktop\Vettori3B_solution\Vettori3B\obj\Debug\Vettori3B.exe.config
