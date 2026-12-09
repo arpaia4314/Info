@@ -1,0 +1,8 @@
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\bin\Debug\Confronto_Ordinamento.exe.config
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\bin\Debug\Confronto_Ordinamento.exe
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\bin\Debug\Confronto_Ordinamento.pdb
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\obj\Debug\Confronto_Ordinamento.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\obj\Debug\Confronto_Ordinamento.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\obj\Debug\Confronto_Ordinamento.exe
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\obj\Debug\Confronto_Ordinamento.pdb
+C:\Users\a.arpaia.4314\Desktop\Confronto_Ordinamento_solution\Confronto_Ordinamento\obj\Debug\Confronto_Ordinamento.exe.config

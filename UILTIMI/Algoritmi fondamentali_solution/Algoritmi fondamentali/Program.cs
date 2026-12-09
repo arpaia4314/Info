@@ -125,7 +125,7 @@ namespace Algoritmi_fondamentali
             Console.WriteLine("g) Ordinamento per SCAMBIO");
 
             Console.ForegroundColor = ConsoleColor.DarkRed;
-            Console.WriteLine("q) ESCI");
+            Console.WriteLine("\nq) ESCI");
             Console.ResetColor();
         }
         public static int IntroduciInteroPositivo(string messaggio)

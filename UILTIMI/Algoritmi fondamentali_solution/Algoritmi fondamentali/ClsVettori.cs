@@ -179,6 +179,27 @@ namespace Algoritmi_fondamentali
             }
         }
         public static void BubbleSort(int[] v)
-        { }
+        {
+            int i = -1;
+            bool scambio;
+            int n = v.Length;
+            int aus;
+            do
+            {
+                i++;
+                scambio = false;
+                for (int j = n - 2; j >= i; j--)
+                {
+                    if (v[j] > v[j + 1])
+                    {
+                        aus = v[j];
+                        v[j] = v[j + 1];
+                        v[j + 1] = aus;
+                        scambio = true;
+                    }
+                }
+            } 
+            while (i!=n-2 && scambio);
+        }
     }
 }
