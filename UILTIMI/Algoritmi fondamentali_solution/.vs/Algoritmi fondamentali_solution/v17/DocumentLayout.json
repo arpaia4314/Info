@@ -1,13 +1,21 @@
 {
   "Version": 1,
+<<<<<<< HEAD
   "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\INFO\\UILTIMI\\Algoritmi fondamentali_solution\\",
+=======
+  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Algoritmi fondamentali_solution\\",
+>>>>>>> 47d6b75c5fa4e4d6894688ee5c77973c80f06041
   "Documents": [
     {
       "AbsoluteMoniker": "D:0:0:{86BEE58A-2101-46DD-830F-02FE5168C7F0}|Algoritmi fondamentali\\Algoritmi fondamentali.csproj|c:\\users\\a.arpaia.4314\\desktop\\info\\uiltimi\\algoritmi fondamentali_solution\\algoritmi fondamentali\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{86BEE58A-2101-46DD-830F-02FE5168C7F0}|Algoritmi fondamentali\\Algoritmi fondamentali.csproj|solutionrelative:algoritmi fondamentali\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{86BEE58A-2101-46DD-830F-02FE5168C7F0}|Algoritmi fondamentali\\Algoritmi fondamentali.csproj|C:\\Users\\a.arpaia.4314\\Desktop\\INFO\\UILTIMI\\Algoritmi fondamentali_solution\\algoritmi fondamentali\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+=======
+      "AbsoluteMoniker": "D:0:0:{86BEE58A-2101-46DD-830F-02FE5168C7F0}|Algoritmi fondamentali\\Algoritmi fondamentali.csproj|C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Algoritmi fondamentali_solution\\algoritmi fondamentali\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+>>>>>>> 47d6b75c5fa4e4d6894688ee5c77973c80f06041
       "RelativeMoniker": "D:0:0:{86BEE58A-2101-46DD-830F-02FE5168C7F0}|Algoritmi fondamentali\\Algoritmi fondamentali.csproj|solutionrelative:algoritmi fondamentali\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,11 +32,19 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ClsVettori.cs",
+<<<<<<< HEAD
               "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\INFO\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\ClsVettori.cs",
               "RelativeDocumentMoniker": "Algoritmi fondamentali\\ClsVettori.cs",
               "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\INFO\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\ClsVettori.cs",
               "RelativeToolTip": "Algoritmi fondamentali\\ClsVettori.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAIwJ4AAAAJAAAAAAAAAA==",
+=======
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\ClsVettori.cs",
+              "RelativeDocumentMoniker": "Algoritmi fondamentali\\ClsVettori.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\ClsVettori.cs",
+              "RelativeToolTip": "Algoritmi fondamentali\\ClsVettori.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAwEkAAAAAAAAAAAAAAA==",
+>>>>>>> 47d6b75c5fa4e4d6894688ee5c77973c80f06041
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T08:55:34.915Z",
               "EditorCaption": ""
@@ -37,11 +53,19 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
+<<<<<<< HEAD
               "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\INFO\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\Program.cs",
               "RelativeDocumentMoniker": "Algoritmi fondamentali\\Program.cs",
               "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\INFO\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\Program.cs",
               "RelativeToolTip": "Algoritmi fondamentali\\Program.cs",
               "ViewState": "AgIAAHsAAAAAAAAAAAAawH8AAAAhAAAAAAAAAA==",
+=======
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\Program.cs",
+              "RelativeDocumentMoniker": "Algoritmi fondamentali\\Program.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Algoritmi fondamentali_solution\\Algoritmi fondamentali\\Program.cs",
+              "RelativeToolTip": "Algoritmi fondamentali\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwF4AAAAxAAAAAAAAAA==",
+>>>>>>> 47d6b75c5fa4e4d6894688ee5c77973c80f06041
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T08:52:46.331Z"
             }

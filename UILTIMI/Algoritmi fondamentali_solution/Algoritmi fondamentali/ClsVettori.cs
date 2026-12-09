@@ -59,6 +59,7 @@ namespace Algoritmi_fondamentali
                 }
                 while (v[i] < v[i - 1]);
         }
+
         public static void CaricaVettoreInteriManuale(int[] v, string msg) //PARAMETRI FORMALI!!! (PF)
         {
             Console.ForegroundColor = ConsoleColor.Red;
@@ -70,6 +71,7 @@ namespace Algoritmi_fondamentali
                 v[i] = Convert.ToInt32(Console.ReadLine());
             }
         }
+
         public static void RicSeqDisordinatoSenzaRipetizioni(int[] v, int x)
         {
             int n=v.Length;
@@ -157,6 +159,7 @@ namespace Algoritmi_fondamentali
             else
                 Console.WriteLine("Non trovato");
         }
+
         public static void SelectionSort(int[] v)
         {
             int posmin, aus;
@@ -178,6 +181,7 @@ namespace Algoritmi_fondamentali
                 }
             }
         }
+
         public static void BubbleSort(int[] v)
         {
             int i = -1;
@@ -190,16 +194,28 @@ namespace Algoritmi_fondamentali
                 scambio = false;
                 for (int j = n - 2; j >= i; j--)
                 {
+<<<<<<< HEAD
                     if (v[j] > v[j + 1])
                     {
                         aus = v[j];
                         v[j] = v[j + 1];
+=======
+                    if (v[i] > v[j + 1])
+                    {
+                        aus = v[i];
+                        v[i] = v[j + 1];
+>>>>>>> 47d6b75c5fa4e4d6894688ee5c77973c80f06041
                         v[j + 1] = aus;
                         scambio = true;
                     }
                 }
+<<<<<<< HEAD
             } 
             while (i!=n-2 && scambio);
+=======
+
+            } while (i != n - 2 && scambio);
+>>>>>>> 47d6b75c5fa4e4d6894688ee5c77973c80f06041
         }
     }
 }
