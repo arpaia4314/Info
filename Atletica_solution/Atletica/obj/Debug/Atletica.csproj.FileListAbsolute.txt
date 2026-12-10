@@ -1,0 +1,8 @@
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\bin\Debug\Atletica.exe.config
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\bin\Debug\Atletica.exe
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\bin\Debug\Atletica.pdb
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\obj\Debug\Atletica.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\obj\Debug\Atletica.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\obj\Debug\Atletica.exe
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\obj\Debug\Atletica.pdb
+C:\Users\alberto.barbero\Desktop\Atletica_solution\Atletica\obj\Debug\Atletica.exe.config
