@@ -30,6 +30,10 @@ namespace Atletica
             };
             ClsOrdinamento.SelectionSort(nazionalità, atleti);
             ClsOrdinamento.StampaVettori(nazionalità, atleti);
+            ClsOrdinamento.ContaNazionalità(nazionalità, atleti);
+            ClsOrdinamento.ContaNazionalitàInput(nazionalità, atleti);
+            Console.WriteLine("Clicca un tasto per concludere");
+            Console.ReadKey(true);
         }
     }
 }

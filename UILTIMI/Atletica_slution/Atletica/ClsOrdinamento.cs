@@ -46,6 +46,7 @@ namespace Atletica
             }
             DisegnaLinea();
         }
+
         public static void DisegnaLinea()
         {
             Console.Write("+");
@@ -57,6 +58,45 @@ namespace Atletica
                     Console.Write("+".PadLeft(21, '-'));
             }
             Console.WriteLine();
+        }
+
+        internal static void ContaNazionalità(string[] nazionalità, string[] atleti)
+        {
+            Console.WriteLine("\n");
+            int cont;
+            int j = 0;
+            for (int i = 0; i < nazionalità.Length ; i = j)
+            {
+                cont = 0;
+                while (j < nazionalità.Length && nazionalità[i] == nazionalità[j])
+                {
+                    cont++;
+                    j++;
+                }
+                Console.WriteLine($"Atleti {nazionalità[i]} -- {cont}");
+            }
+        }
+
+        internal static void ContaNazionalitàInput(string[] nazionalità, string[] atleti)
+        {
+            Console.WriteLine("\n");
+            int cont = 0;
+            bool sup = false;
+            int i = 0;
+            Console.Write("Inserisci una nazionalità: ");
+            string input = Console.ReadLine();
+            while (i < nazionalità.Length && !sup)
+            {
+                if (nazionalità[i] == nazionalità[i])
+                    cont++;
+                else if (nazionalità[i].CompareTo(input) > 0)
+                    sup = true;
+
+            }
+            if (cont != 0)
+                Console.WriteLine($"Atleti {input} -- {cont}");
+            else
+                Console.WriteLine($"{input} non ha atleti ");
         }
     }
 }

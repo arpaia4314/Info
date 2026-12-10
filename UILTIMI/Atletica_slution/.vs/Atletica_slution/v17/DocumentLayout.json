@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\Atletica_slution\\",
+  "WorkspaceRootPath": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Atletica_slution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3609ED20-1F0C-45E0-8A96-4589EC30D9FC}|Atletica\\Atletica.csproj|c:\\users\\a.arpaia.4314\\desktop\\atletica_slution\\atletica\\clsordinamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3609ED20-1F0C-45E0-8A96-4589EC30D9FC}|Atletica\\Atletica.csproj|c:\\users\\a.arpaia.4314\\desktop\\info\\uiltimi\\atletica_slution\\atletica\\clsordinamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3609ED20-1F0C-45E0-8A96-4589EC30D9FC}|Atletica\\Atletica.csproj|solutionrelative:atletica\\clsordinamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3609ED20-1F0C-45E0-8A96-4589EC30D9FC}|Atletica\\Atletica.csproj|c:\\users\\a.arpaia.4314\\desktop\\atletica_slution\\atletica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3609ED20-1F0C-45E0-8A96-4589EC30D9FC}|Atletica\\Atletica.csproj|C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Atletica_slution\\atletica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3609ED20-1F0C-45E0-8A96-4589EC30D9FC}|Atletica\\Atletica.csproj|solutionrelative:atletica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ClsOrdinamento.cs",
-              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\Atletica_slution\\Atletica\\ClsOrdinamento.cs",
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Atletica_slution\\Atletica\\ClsOrdinamento.cs",
               "RelativeDocumentMoniker": "Atletica\\ClsOrdinamento.cs",
-              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\Atletica_slution\\Atletica\\ClsOrdinamento.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Atletica_slution\\Atletica\\ClsOrdinamento.cs",
               "RelativeToolTip": "Atletica\\ClsOrdinamento.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowFkAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T07:58:46.903Z",
               "EditorCaption": ""
@@ -37,11 +37,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\Atletica_slution\\Atletica\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Atletica_slution\\Atletica\\Program.cs",
               "RelativeDocumentMoniker": "Atletica\\Program.cs",
-              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\Atletica_slution\\Atletica\\Program.cs",
+              "ToolTip": "C:\\Users\\a.arpaia.4314\\Desktop\\Info\\UILTIMI\\Atletica_slution\\Atletica\\Program.cs",
               "RelativeToolTip": "Atletica\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA0wB8AAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCEAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T07:54:44.863Z",
               "EditorCaption": ""

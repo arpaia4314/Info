@@ -6,3 +6,11 @@ C:\Users\a.arpaia.4314\Desktop\Atletica_slution\Atletica\obj\Debug\Atletica.cspr
 C:\Users\a.arpaia.4314\Desktop\Atletica_slution\Atletica\obj\Debug\Atletica.exe
 C:\Users\a.arpaia.4314\Desktop\Atletica_slution\Atletica\obj\Debug\Atletica.pdb
 C:\Users\a.arpaia.4314\Desktop\Atletica_slution\Atletica\obj\Debug\Atletica.exe.config
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\bin\Debug\Atletica.exe.config
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\bin\Debug\Atletica.exe
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\bin\Debug\Atletica.pdb
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\obj\Debug\Atletica.csproj.AssemblyReference.cache
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\obj\Debug\Atletica.exe.config
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\obj\Debug\Atletica.csproj.CoreCompileInputs.cache
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\obj\Debug\Atletica.exe
+C:\Users\a.arpaia.4314\Desktop\Info\UILTIMI\Atletica_slution\Atletica\obj\Debug\Atletica.pdb
